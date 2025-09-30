@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f7f7f7;
+}
+h1 {
+  color: #333;
+}
+nav button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #0078d7;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+nav button:hover {
+  background: #005a9e;
+}

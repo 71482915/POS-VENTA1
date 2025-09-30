@@ -1,0 +1,25 @@
+{
+  "name": "pos-ventas",
+  "version": "1.0.0",
+  "description": "Sistema POS de ventas con Excel (importar/exportar)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.tunegocio.pos",
+    "productName": "POS Ventas",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}

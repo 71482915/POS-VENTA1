@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>POS Ventas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>💻 Sistema POS Ventas</h1>
+  <nav>
+    <button onclick="show('usuarios')">Usuarios</button>
+    <button onclick="show('inventario')">Inventario</button>
+    <button onclick="show('categorias')">Categorías</button>
+    <button onclick="show('productos')">Productos</button>
+    <button onclick="show('ventas')">Ventas</button>
+    <button onclick="show('facturas')">Facturas</button>
+  </nav>
+
+  <section id="content"></section>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
